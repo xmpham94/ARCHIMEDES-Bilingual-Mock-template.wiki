@@ -1,5 +1,3 @@
-# Data Access
-
 🌐 Language: English | [Français](Acces-aux-donnees)
 -----------------------------------------------------
 
