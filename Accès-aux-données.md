@@ -1,5 +1,3 @@
-# Accès aux données
-
 🌐 Langue : Français | [English](Data-Access)
 -----------------------------------------------------
 
